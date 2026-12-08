@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vikas Srinivasan — 3D Game Artist & Game Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <strong id="navName">VIKAS SRINIVASAN</strong>
+    <div class="links"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1 id="headline">I design and build games.</h1>
+    <p class="sub" id="subline"></p>
+    <div class="stage">
+      <div class="hud"><span>COINS <b id="score">0</b>/<span id="total">0</span></span><span id="msg"></span></div>
+      <canvas id="game" width="480" height="180" aria-label="Small playable game: collect the coins"></canvas>
+    </div>
+    <div class="pad" aria-label="Touch controls">
+      <button id="bL" aria-label="Move left">◀</button><button id="bJ" aria-label="Jump">JUMP</button><button id="bR" aria-label="Move right">▶</button>
+    </div>
+    <p class="hint">Arrow keys or A/D to move, Space to jump. Collect every coin.</p>
+  </header>
+
+  <section id="work">
+    <h2>Projects</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="skills">
+    <h2>Toolbox</h2>
+    <div class="cols" id="skillCols"></div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about" id="aboutText"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <a class="big" id="emailLink" href="#"></a>
+    <div class="social" id="social"></div>
+  </section>
+
+  <footer>© <span id="yr"></span> <span id="footName"></span></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
